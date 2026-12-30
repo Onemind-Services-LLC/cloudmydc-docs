@@ -33,7 +33,7 @@ const config = {
       ({
         docs: {
           sidebarPath: require.resolve("./sidebars.js"),
-          remarkPlugins: [require("remark-slug")],
+          rehypePlugins: [require("rehype-slug").default],
           routeBasePath: "/",
         },
         theme: {
