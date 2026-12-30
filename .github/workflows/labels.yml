@@ -15,6 +15,9 @@ concurrency:
 
 jobs:
   labels:
+    permissions:
+      contents: read
+      issues: write
     runs-on: ubuntu-latest
     name: Sync labels
     steps:
