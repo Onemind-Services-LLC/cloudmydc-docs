@@ -1,6 +1,6 @@
 {
   "name": "cloudmydc-docs",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "private": true,
   "scripts": {
     "docusaurus": "docusaurus",
@@ -41,6 +41,7 @@
     "**/express": "4.22.3",
     "**/follow-redirects": "1.16.2",
     "**/glob": "14.0.6",
+    "**/html-minifier-terser": "file:./vendor/html-minifier-terser",
     "**/image-size": "2.3.0",
     "**/micromatch": "4.0.8",
     "**/proxy-addr": "2.0.8",
